@@ -1,0 +1,10 @@
+langgraph
+google-generativeai
+pymongo
+python-dotenv
+requests
+beautifulsoup4
+langchain
+langchain-community
+qdrant-client
+sentence-transformers
