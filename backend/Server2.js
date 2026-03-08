@@ -4,6 +4,8 @@ const MarkdownIt = require("markdown-it");
 const cors = require("cors");
 const axios = require("axios");
 
+require('dotenv').config();
+
 const app = express();
 app.use(cors());
 app.use(express.json());
@@ -15,11 +17,11 @@ const md = new MarkdownIt({
 });
 
 // 🔗 MongoDB connection
-const MONGO_URI = "mongodb+srv://saiharshatech:OdvTv6ex3wWH17wX@cluster0.md683vl.mongodb.net/";
-const DB_NAME = "article_system";
-const COLLECTION_NAME = "Article_Collection";
+const MONGO_URI = process.env.MONGO_URI;
+const DB_NAME = process.env.DB_NAME;
+const COLLECTION_NAME = process.env.COLLECTION_NAME;
 
-const FLASK_API = "http://localhost:5000/generate-article";
+const FLASK_API = process.env.FLASK_API;
 
 let collection;
 
